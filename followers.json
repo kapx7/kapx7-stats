@@ -1,64 +1,64 @@
 {
   "estimated_listeners": 2120,
-  "total_followers": 50701,
-  "own_followers": 29001,
-  "partner_followers": 21700,
+  "total_followers": 50816,
+  "own_followers": 29038,
+  "partner_followers": 21778,
   "playlist_count": 9,
   "playlists": [
     {
       "id": "2IKqGFIf9ZmmvGo28VnaUu",
       "name": "INDIE INJECTION",
       "group": "own",
-      "followers": 13664
+      "followers": 13683
     },
     {
       "id": "3LCIojD65vtzpQ9hfzjQjP",
       "name": "RAP REIGN",
       "group": "own",
-      "followers": 9996
+      "followers": 10005
     },
     {
       "id": "7L7mvbDZ5jffsXxZFCJNK1",
       "name": "FOCUS STATE",
       "group": "own",
-      "followers": 5341
+      "followers": 5350
     },
     {
       "id": "3XY5G4aKMF3P6Hgdre9oi1",
       "name": "echo indie",
       "group": "partner",
-      "followers": 7571
+      "followers": 7580
     },
     {
       "id": "63CMbhT009coXMekfIesra",
       "name": "echo rap",
       "group": "partner",
-      "followers": 4178
+      "followers": 4191
     },
     {
       "id": "1yl9U3a2ZhASwKgGrZoWmC",
       "name": "Half Awake",
       "group": "partner",
-      "followers": 3077
+      "followers": 3091
     },
     {
       "id": "0bcJP0N7RUHD9XwfQHu4fD",
       "name": "Love in Low Light",
       "group": "partner",
-      "followers": 2151
+      "followers": 2165
     },
     {
       "id": "1nlVRSqcMbNFiYOQRWczAE",
       "name": "last message",
       "group": "partner",
-      "followers": 1867
+      "followers": 1880
     },
     {
       "id": "1fD7rryBMAX3Q0K4Kn0EIR",
       "name": "Alt Rock Sunset",
       "group": "partner",
-      "followers": 2856
+      "followers": 2871
     }
   ],
-  "updated_at": "2027-01-01T14:26:31.027Z"
+  "updated_at": "2027-01-02T12:56:52.494Z"
 }
